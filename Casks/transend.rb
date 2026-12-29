@@ -1,6 +1,6 @@
 cask "transend" do
-  version "0.1.7"
-  sha256 "e2257cad258870e801660fe60d865f4328bf2be558902a376a526a4a3a22cddf"
+  version "0.1.8"
+  sha256 "f0c170ca797ce22b20c5d9c6558e67ef10ba855faddf27db572d5876abc173c4"
 
   url "https://github.com/jinqimu/Transend/releases/download/v#{version}/Transend-#{version}.dmg"
   name "Transend"
